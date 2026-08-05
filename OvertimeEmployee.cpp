@@ -4,14 +4,14 @@ int main()
 {
     int i = 1;
     int hours;
-    float overtimePay;
+    int overtimePay;
     while (i <= 10)
     {
         cout << "Enter working hours of Employee " << i << ": ";
         cin >> hours;
         if (hours > 40)
         {
-            overtimePay = (hours - 40) * 12.0;
+            overtimePay = (hours - 40) * 12;
         }
         else
         {
